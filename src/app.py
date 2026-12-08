@@ -17,7 +17,7 @@ def home():
         model_inputs = format_model_inputs(form_input)
         prediction = Model().predict(model_inputs)
 
-         return render_template('index.html', prediction=prediction)
+        return render_template('index.html', prediction=prediction)
 
     return render_template('index.html')
 
